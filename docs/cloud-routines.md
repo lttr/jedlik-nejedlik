@@ -22,5 +22,7 @@ disable its schedule; the file can still be run by hand.
 - No MCP connectors, so no routine can write to the CMS.
 - The setup script doesn't run `pnpm install`; `session-bootstrap.sh` does, so
   the lockfile a run is about to change stays authoritative.
-- `scripts/cloud-setup.sh` installs the `maintenance` plugin both routine files
-  rely on. Local sessions don't load it.
+- The setup script is `claude/scripts/cloud-setup.sh` in `lttr/dotfiles`,
+  fetched with `curl`. It installs the plugins listed in
+  `.claude/settings.json`, including the `maintenance` plugin both routine
+  files rely on.
