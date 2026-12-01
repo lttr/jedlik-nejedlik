@@ -19,7 +19,7 @@ GoPay Checkout for On-demand Courses.
 | Fonts           | `@nuxt/fonts` (Poppins, metric-fallback CLS tuning)               |
 | Icons           | `@nuxt/icon` (Iconify: `bi`, `logos`, `uil`) + auto-imported SVGs |
 | Images          | `@nuxt/image` with the Directus provider                          |
-| SEO / OG        | `@nuxtjs/seo` (sitemap, robots, OG image at build time)           |
+| SEO / OG        | `@nuxtjs/seo` (sitemap, robots)                                   |
 | Analytics       | [Plausible](https://plausible.io), self-hosted                    |
 | Error tracking  | [Sentry](https://sentry.io) (`@sentry/nuxt`)                      |
 | Validation      | [Zod](https://zod.dev)                                            |
