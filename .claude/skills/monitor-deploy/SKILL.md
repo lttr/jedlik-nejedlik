@@ -93,7 +93,7 @@ Then `git log <last-good>..HEAD --stat` to see exactly which files changed in th
 coolify deploy get <deployment-uuid> --format json | jq -r '.logs | fromjson | .[] | select(.type=="stderr") | .output' | tail -200
 ```
 
-Cross-reference the error against the diff from step 4. Map to project files (`nixpacks.toml`, `.node-version`, `pnpm-lock.yaml`, `web/`, `Dockerfile`), suggest concrete fix referencing the failing line. Quote error with timestamp.
+Cross-reference the error against the diff from step 4. Map to project files (`nixpacks.toml`, `.node-version`, `pnpm-lock.yaml`, `web/`), suggest concrete fix referencing the failing line. Quote error with timestamp.
 
 ## Notes
 
