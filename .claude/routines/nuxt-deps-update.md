@@ -129,7 +129,8 @@ not this run tripped on them.
 Upstream `vite@7.3.2` is in the tree and is what the hoisted root
 `node_modules/vite` points at, pulled in by `autoInstallPeers` as a
 peer-resolution key. No importer declares it. The `vite: "catalog:"` override
-does correctly redirect `@nuxt/vite-builder` to core 0.3.0, so the copy that
+does correctly redirect `@nuxt/vite-builder` to the catalog's
+`@voidzero-dev/vite-plus-core`, so the copy that
 matters is right — but this is the same shape as the h3 incident and nothing in
 `pnpm-workspace.yaml` mentions it. Re-check it each run; if a second real vite
 starts reaching something that matters, it needs its own ISSUE comment.
