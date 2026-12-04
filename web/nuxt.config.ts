@@ -146,6 +146,10 @@ export default defineNuxtConfig({
     },
   },
 
+  // @nuxtjs/seo 6 installs it by default; nothing here wants /llms.txt or
+  // Markdown page variants.
+  aiReady: false,
+
   eslint: {
     config: {
       nuxt: {
@@ -196,6 +200,9 @@ export default defineNuxtConfig({
     sourcemaps: { disable: true },
     telemetry: false,
   },
+
+  // Also on by default since @nuxtjs/seo 6; it would poll from every tab.
+  skewProtection: false,
 
   svgo: {
     autoImportPath: "./assets/svgs/",

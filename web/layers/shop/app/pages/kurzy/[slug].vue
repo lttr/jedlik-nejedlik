@@ -66,9 +66,9 @@ const directusUrl = useRuntimeConfig().public.directusUrl
 // Absolute on purpose: the Course resolver leaves `url` as given, unlike the
 // breadcrumb and offer ones, and a crawler wants the canonical form.
 const courseUrl = new URL(`/kurzy/${slug}`, SITE_URL).href
-// Computed, not a function: the same URL is asked for six times per head
-// evaluation (og, twitter, both dimensions, the schema.org image), and it is
-// only rebuilt when the Course itself changes.
+// Computed, not a function: the same URL is asked for several times per head
+// evaluation (og:image, both dimensions, the schema.org image), and it is only
+// rebuilt when the Course itself changes.
 const ogImage = computed(() =>
   course.value?.cover ? courseOgImageUrl(directusUrl, course.value.cover.id) : undefined,
 )
@@ -82,8 +82,6 @@ useSeoMeta({
   ogImageWidth: () => (ogImage.value === undefined ? undefined : OG_IMAGE_WIDTH),
   ogImageHeight: () => (ogImage.value === undefined ? undefined : OG_IMAGE_HEIGHT),
   ogType: "website",
-  twitterCard: "summary_large_image",
-  twitterImage: () => ogImage.value,
 })
 
 // A Course entity with its offer, never a Product as well (spec). No identity

@@ -1,7 +1,3 @@
-// nuxt-robots types the `robots` route rule for the app only, not for nuxt.config files.
-// oxlint-disable-next-line typescript/triple-slash-reference
-/// <reference path="../../.nuxt/types/nuxt-robots-nitro.d.ts" />
-
 import { fileURLToPath } from "node:url"
 
 // Baked into the build, so the env var is read here rather than from
