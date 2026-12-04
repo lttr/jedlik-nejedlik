@@ -26,7 +26,7 @@
     "@lttr/nuxt-config-eslint": "^0.4.2",
     "@lttr/nuxt-config-postcss": "^0.0.8",
     "@lttr/nuxt-validated-runtime-config": "^0.1.2",
-    "@nuxt/devtools": "^3.4.2",
+    "@nuxt/devtools": "^4.3.0",
     "@nuxt/eslint": "^1.17.0",
     "@nuxt/fonts": "^1.2.2",
     "@nuxt/icon": "^2.6.4",

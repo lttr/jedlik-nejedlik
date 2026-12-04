@@ -152,13 +152,7 @@ export default defineNuxtConfig({
 
   vite: {
     optimizeDeps: {
-      include: [
-        "@directus/sdk",
-        "@plausible-analytics/tracker",
-        "@vue/devtools-core",
-        "@vue/devtools-kit",
-        "zod",
-      ],
+      include: ["@directus/sdk", "@plausible-analytics/tracker", "zod"],
     },
   },
 
