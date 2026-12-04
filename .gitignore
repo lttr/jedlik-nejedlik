@@ -14,6 +14,8 @@ node_modules
 design/images/generated*
 
 # Claude
+CLAUDE.local.md
+.claude/settings.local.json
 .claude/worktrees
 
 # Session working evidence, not repository content
