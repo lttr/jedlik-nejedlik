@@ -26,10 +26,7 @@
             loading="lazy"
           />
           <blockquote>„{{ DOCTOR_REVIEW.shortQuote }}“</blockquote>
-          <figcaption>
-            <strong>{{ DOCTOR_REVIEW.name }}</strong
-            >, dětská lékařka
-          </figcaption>
+          <figcaption><strong>{{ DOCTOR_REVIEW.name }}</strong>, dětská lékařka</figcaption>
         </figure>
       </div>
       <div class="hero-cover">

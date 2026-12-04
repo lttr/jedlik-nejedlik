@@ -125,18 +125,13 @@
             </blockquote>
             <figcaption>
               <img :src="DOCTOR_REVIEW.image" alt="" class="avatar" width="48" height="48" />
-              <span
-                ><strong>{{ DOCTOR_REVIEW.name }}</strong
-                >, dětská lékařka</span
-              >
+              <span><strong>{{ DOCTOR_REVIEW.name }}</strong>, dětská lékařka</span>
             </figcaption>
           </figure>
           <div class="review-stack">
             <figure v-for="review of PARENT_QUOTES" :key="review.name" class="review-card">
               <blockquote>{{ review.quote }}</blockquote>
-              <figcaption>
-                <strong>{{ review.name }}</strong> · {{ review.role }}
-              </figcaption>
+              <figcaption><strong>{{ review.name }}</strong> · {{ review.role }}</figcaption>
             </figure>
           </div>
         </div>

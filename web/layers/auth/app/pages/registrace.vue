@@ -3,8 +3,7 @@
     <AuthPanel title="Registrace">
       <template v-if="submittedEmail">
         <p class="success-message" role="status">
-          Poslali jsme vám ověřovací e-mail na adresu <strong>{{ submittedEmail }}</strong
-          >.
+          Poslali jsme vám ověřovací e-mail na adresu <strong>{{ submittedEmail }}</strong>.
         </p>
         <p>
           <strong>Účet zatím není aktivní.</strong> Registraci dokončíte kliknutím na odkaz

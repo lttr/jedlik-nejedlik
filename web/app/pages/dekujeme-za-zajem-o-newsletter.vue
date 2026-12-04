@@ -5,8 +5,7 @@
     <template v-if="pdfDownload">
       <p class="gift-text">
         Jako poděkování si můžete stáhnout
-        <strong>{{ pdfDownload.label }}</strong
-        >.
+        <strong>{{ pdfDownload.label }}</strong>.
       </p>
       <a
         :href="pdfDownload.url"

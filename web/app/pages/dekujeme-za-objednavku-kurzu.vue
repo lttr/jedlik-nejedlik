@@ -2,10 +2,7 @@
   <ThankYouPage :title="course ? course.name : GENERIC_TITLE">
     <template v-if="course">
       <p class="lead">Platba proběhla úspěšně a Vaše přihláška je potvrzená.</p>
-      <p>
-        Kurz začíná <strong>{{ course.startDate }}</strong
-        >.
-      </p>
+      <p>Kurz začíná <strong>{{ course.startDate }}</strong>.</p>
     </template>
     <p v-else class="lead">Platba proběhla úspěšně.</p>
     <p>Potvrzení přihlášky i doklad o zaplacení Vám dorazí e-mailem.</p>

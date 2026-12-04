@@ -24,8 +24,8 @@
       <template v-else-if="mode === 'sent'">
         <p class="success-message" role="status">{{ authMessages.resetLinkSent }}</p>
         <p>
-          Odkaz jsme poslali na adresu <strong>{{ requestedFor }}</strong
-          >. {{ authMessages.checkSpam }}
+          Odkaz jsme poslali na adresu <strong>{{ requestedFor }}</strong>.
+          {{ authMessages.checkSpam }}
         </p>
       </template>
 

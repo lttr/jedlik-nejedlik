@@ -17,9 +17,7 @@
             >
           </li>
         </ul>
-        <p class="bonus">
-          <strong>{{ BONUS.title }}</strong> {{ BONUS.text }}
-        </p>
+        <p class="bonus"><strong>{{ BONUS.title }}</strong> {{ BONUS.text }}</p>
         <BuyLink size="big" class="buy-full" />
       </div>
     </div>

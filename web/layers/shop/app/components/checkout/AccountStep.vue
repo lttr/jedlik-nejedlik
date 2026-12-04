@@ -1,15 +1,12 @@
 <template>
   <CheckoutStep :number="1" title="Účet" :done="email !== null">
-    <p v-if="email !== null" class="muted">
-      Přihlášeni jako <strong>{{ email }}</strong>
-    </p>
+    <p v-if="email !== null" class="muted">Přihlášeni jako <strong>{{ email }}</strong></p>
 
     <!-- The verification link wins over this panel: the Account came back to
          finish the order, not to be told to check their inbox again. -->
     <template v-else-if="registeredEmail !== '' && !verified">
       <ShopNotice tone="success">
-        Poslali jsme vám ověřovací e-mail na&nbsp;adresu <strong>{{ registeredEmail }}</strong
-        >.
+        Poslali jsme vám ověřovací e-mail na&nbsp;adresu <strong>{{ registeredEmail }}</strong>.
       </ShopNotice>
       <p>
         <strong>Účet zatím není aktivní.</strong> Registraci dokončíte kliknutím na&nbsp;odkaz

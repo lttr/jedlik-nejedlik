@@ -16,9 +16,9 @@ allowBuilds:
 # declared at all — see the note under `overrides` below.
 #
 # THREE ROWS MOVE AS ONE. Both rows here are EXACT pins — not `latest`, not a
-# range — and so is `rolldown` in `web/package.json`. vite-plus 1.1.0 bundles
-# core 1.1.0 and rolldown 1.2.12; those are the numbers the other two rows
-# carry (`vp --version` lists them).
+# range — and so is `rolldown` in `web/package.json`. vite-plus 1.9.0 bundles
+# core 8.4.0 and rolldown 1.3.4; those are the numbers the other two rows
+# carry (`vp toolchain` lists them).
 #
 # Why exact: rolldown ships a native binary, and a skew between it and the copy
 # the CLI bundles breaks `vp` outright. The core alias is the same hazard from
@@ -31,8 +31,8 @@ allowBuilds:
 # of the set while the pinned two stayed put. Bump all three together, or none;
 # `vp migrate` after the bump applies the release's config changes.
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@1.1.0
-  vite-plus: 1.1.0
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.0
+  vite-plus: 1.9.0
 
 # Nuxt+pnpm need (since `nuxi init`); vp subprocesses also rely on it. Don't
 # enable enableGlobalVirtualStore — breaks resolution the same way.
@@ -46,33 +46,19 @@ shamefullyHoist: true
 
 overrides:
   # ISSUE: Nuxt/@nuxt/vite-builder pull their own upstream vite instead of the
-  #   aliased build — @nuxt/vite-builder 4.6.1 declares `vite: ^8.3.2` as a
+  #   aliased build — @nuxt/vite-builder 4.7.1 declares `vite: ^8.4.0` as a
   #   direct DEPENDENCY, not a peer. `catalog:` forces ALL transitive deps onto
   #   ours.
   # DELETE WHEN: Nuxt ships vite-plus compat. NOTE: this does NOT drop the
-  #   `rolldown` devDep in web/ — nuxt 4.6.1 peers `rolldown: ~1.2.1` and does
+  #   `rolldown` devDep in web/ — nuxt 4.7.1 peers `rolldown: ^1.1.5` and does
   #   not mark it optional, so it stays required with or without the alias.
   vite@*: "catalog:"
 
 # NOTE: `vitest` is neither aliased nor declared. vite-plus 1.x depends on an
-#   exact vitest (5.0.3 at 1.1.0) and re-exports it as `vite-plus/test`, which
+#   exact vitest (5.1.2 at 1.9.0) and re-exports it as `vite-plus/test`, which
 #   is what our tests and vitest configs import, so a single `vite-plus` install
 #   is the whole test runner. A direct `vitest` pin would only be a second copy
 #   to keep in step.
-
-# ISSUE: vite-plus-core's version string (1.1.0) satisfies no upstream `vite`
-#   range, so every package peering on `vite` reports an unmet peer. Under
-#   pnpm 11.2.2 these are WARNINGS,
-#   not install errors — verified 2026-08-27 by removing the rules and
-#   re-resolving: `pnpm install` still exits 0. The rules are noise
-#   suppression, and they earn their keep by keeping a genuine peer problem
-#   visible.
-# DELETE WHEN: Nuxt ships vite-plus compat (same trigger as the override above).
-peerDependencyRules:
-  allowAny:
-    - vite
-  allowedVersions:
-    vite: "*"
 
 permissions:
   fallow:

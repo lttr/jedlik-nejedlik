@@ -1,9 +1,7 @@
 <template>
   <PageWrapper>
     <AuthPanel title="Můj účet">
-      <p>
-        Jste přihlášeni jako <strong>{{ account?.email }}</strong>
-      </p>
+      <p>Jste přihlášeni jako <strong>{{ account?.email }}</strong></p>
 
       <button type="button" class="p-button" :disabled="logOutPending" @click="onLogOut">
         Odhlásit se

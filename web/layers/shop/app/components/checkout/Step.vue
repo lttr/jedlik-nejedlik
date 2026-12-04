@@ -1,9 +1,6 @@
 <template>
   <section class="step" :class="{ done, locked }">
-    <h2>
-      <span class="num" aria-hidden="true">{{ done ? "✓" : number }}</span
-      >{{ title }}
-    </h2>
+    <h2><span class="num" aria-hidden="true">{{ done ? "✓" : number }}</span>{{ title }}</h2>
     <slot />
   </section>
 </template>
