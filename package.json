@@ -20,5 +20,5 @@
     "fallow": "^3.43.1",
     "vite-plus": "catalog:"
   },
-  "packageManager": "pnpm@11.2.2"
+  "packageManager": "pnpm@12.26.0"
 }

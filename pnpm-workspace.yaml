@@ -1,7 +1,7 @@
 packages:
   - web
 
-# pnpm 11 hard-errors on unreviewed dependency build scripts (strictDepBuilds),
+# pnpm hard-errors on unreviewed dependency build scripts (strictDepBuilds),
 # so every package that runs one must be listed explicitly.
 allowBuilds:
   "@parcel/watcher": false
@@ -73,3 +73,7 @@ peerDependencyRules:
     - vite
   allowedVersions:
     vite: "*"
+
+permissions:
+  fallow:
+    skills: false

@@ -24,7 +24,7 @@ GoPay Checkout for On-demand Courses.
 | Error tracking  | [Sentry](https://sentry.io) (`@sentry/nuxt`)                      |
 | Validation      | [Zod](https://zod.dev)                                            |
 | Toolchain       | [Vite+](https://viteplus.dev/) (`vp`) — Oxfmt, Oxlint; ESLint     |
-| Package manager | pnpm 11 (workspace monorepo)                                      |
+| Package manager | pnpm 12 (workspace monorepo)                                      |
 | Hosting         | [Coolify](https://coolify.io)                                     |
 
 ## Prerequisites
