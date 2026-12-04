@@ -1,6 +1,6 @@
 // nuxt-robots augments NitroRouteConfig with `robots` only for the app
 // context, not the node context that typechecks nuxt.config files.
-// eslint-disable-next-line @typescript-eslint/triple-slash-reference
+// oxlint-disable-next-line typescript/triple-slash-reference
 /// <reference path="../../.nuxt/types/nuxt-robots-nitro.d.ts" />
 
 export default defineNuxtConfig({

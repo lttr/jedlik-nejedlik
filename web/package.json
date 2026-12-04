@@ -40,6 +40,7 @@
     "eslint": "^10.16.0",
     "eslint-merge-processors": "^2.0.0",
     "eslint-plugin-baseline-js": "^0.7.7",
+    "eslint-plugin-oxlint": "^1.96.0",
     "eslint-processor-vue-blocks": "^2.0.0",
     "nuxt": "^4.7.1",
     "nuxt-svgo": "^5.3.6",
