@@ -34,6 +34,7 @@ The push to `master` is what triggers the Coolify deploy. Watch it with the `mon
 ## Non-obvious
 
 - Before writing or editing Czech copy in `web/app/`, call the Skill tool with `writing:czech-typography` (dashes, quotes, non-breaking spaces, units).
+- Vue conventions live in the `vue-conventions` skill, not in `.claude/rules/`.
 - Toolchain is Vite+ (`vp`). Build with `vp run build`, never `vp build` (raw Vite, no `index.html` entry). Running/driving the dev server: see the `run-jedlik-nejedlik` skill.
 - Three exact pins move as one: `rolldown` in `web/`, the `vite`/`vite-plus` catalog rows. Never widen or split them — rolldown is vendored inside vite-plus-core, not npm-resolved, so only the pin keeps our copy matching the one `vp` runs. Why: `pnpm-workspace.yaml` under `catalog:`. Updates: `.claude/routines/nuxt-deps-update.md`. Vitest comes with vite-plus: import from `vite-plus/test`, never declare `vitest`.
 - The pre-commit hook is part of the gate: it runs `vp staged` and then `check:all` in full. The hook is commented — read `.vite-hooks/pre-commit`. The build is not a check; it runs on deploy (`vp run build` locally).
