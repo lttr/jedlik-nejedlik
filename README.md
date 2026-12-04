@@ -112,5 +112,7 @@ touching code, are in [CLAUDE.md](CLAUDE.md).
 
 ## Deployment
 
-Hosted on **Coolify**, built with **Nixpacks**. The
+Hosted on **Coolify**, built with **Railpack**. The
 `jedlik-nejedlik-production` app **auto-deploys on push to `master`**.
+Railpack needs no config file: it takes Node from `.node-version`, pnpm from
+`packageManager`, and runs the root `build` and `start` scripts.
