@@ -42,8 +42,6 @@
     "@iconify-json/bi",
     "@iconify-json/logos",
     "@iconify-json/uil",
-    // Peer of @vueuse/nuxt.
-    "@vueuse/core",
     // Transitive: provided by eslint config, imported directly.
     "eslint-plugin-es-x",
     // Nuxt module registered via a conditional string in nuxt.config.ts

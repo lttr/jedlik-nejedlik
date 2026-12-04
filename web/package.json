@@ -37,7 +37,6 @@
     "@total-typescript/ts-reset": "^0.6.1",
     "@types/node": "^26.6.11",
     "@vueuse/core": "^15.1.0",
-    "@vueuse/nuxt": "^15.1.0",
     "eslint": "^10.16.0",
     "eslint-merge-processors": "^2.0.0",
     "eslint-plugin-baseline-js": "^0.7.7",

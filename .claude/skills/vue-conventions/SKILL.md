@@ -23,7 +23,7 @@ Apply these whenever creating or modifying `.vue` files or Nuxt composables/plug
 - ALWAYS keep computed properties pure — no mutations, no async, no logging.
 - USE `defineModel()` for two-way binding instead of manual prop+emit pairs.
 - PREFER `ref()` over `reactive()` for state.
-- PREFER VueUse composables over custom browser/DOM/state implementations (e.g. `useEventListener` over manual `addEventListener` + cleanup). `@vueuse/nuxt` is installed and auto-imports.
+- PREFER VueUse composables over custom browser/DOM/state implementations (e.g. `useEventListener` over manual `addEventListener` + cleanup). Import them from `@vueuse/core`.
 
 ## Template Directives
 

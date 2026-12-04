@@ -52,6 +52,7 @@
 </template>
 
 <script setup lang="ts">
+import { useIntersectionObserver } from "@vueuse/core"
 import MediaStrip from "../MediaStrip.vue"
 import BuyLink from "./BuyLink.vue"
 import { COVER_BADGES, DOCTOR_REVIEW } from "./content"

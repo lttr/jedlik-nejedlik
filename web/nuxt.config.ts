@@ -53,7 +53,6 @@ export default defineNuxtConfig({
     ...plausibleModules,
     "@nuxtjs/seo",
     "nuxt-svgo",
-    "@vueuse/nuxt",
     "@dxup/nuxt",
     "@sentry/nuxt/module",
   ],

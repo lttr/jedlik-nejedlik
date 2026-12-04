@@ -23,6 +23,7 @@
 </template>
 
 <script lang="ts" setup>
+import { useIntervalFn, useTimeoutFn } from "@vueuse/core"
 import { checkoutPath } from "#layers/base/shared/utils/pending-checkout"
 import type { SettlementState } from "#layers/shop/shared/utils/settlement"
 import PageWrapper from "#layers/base/app/components/PageWrapper.vue"

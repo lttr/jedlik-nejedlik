@@ -57,6 +57,7 @@
 </template>
 
 <script setup lang="ts">
+import { useEventListener } from "@vueuse/core"
 import { PREVIEW_IMAGE_IDS } from "./content"
 
 const lightboxDialog = useTemplateRef<HTMLDialogElement>("lightboxDialog")
