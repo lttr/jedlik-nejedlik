@@ -114,5 +114,8 @@ touching code, are in [CLAUDE.md](CLAUDE.md).
 
 Hosted on **Coolify**, built with **Railpack**. The
 `jedlik-nejedlik-production` app **auto-deploys on push to `master`**.
-Railpack needs no config file: it takes Node from `.node-version`, pnpm from
-`packageManager`, and runs the root `build` and `start` scripts.
+Railpack takes Node from `.node-version` and pnpm from `packageManager`, and
+runs the root `build` script. `railpack.json` limits the runtime image to Node
+and `web/.output`, which Nitro bundles with its own dependencies. Copying the
+full `node_modules` added about 200 MB and several minutes of image export to
+every deploy.
