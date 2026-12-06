@@ -115,7 +115,20 @@ touching code, are in [CLAUDE.md](CLAUDE.md).
 Hosted on **Coolify**, built with **Railpack**. The
 `jedlik-nejedlik-production` app **auto-deploys on push to `master`**.
 Railpack takes Node from `.node-version` and pnpm from `packageManager`, and
-runs the root `build` script. `railpack.json` limits the runtime image to Node
-and `web/.output`, which Nitro bundles with its own dependencies. Copying the
-full `node_modules` added about 200 MB and several minutes of image export to
-every deploy.
+runs the root `build` script. `railpack.json` overrides two parts of the plan
+it generates, both for deploy time:
+
+- **Runtime image.** It holds only Node and `web/.output`, which Nitro bundles
+  with its own dependencies. Copying the full `node_modules` added about 200 MB
+  and several minutes of image export to every deploy.
+- **Install step.** Railpack copies the whole repo into the install step when a
+  `package.json` has a `prepare` or `postinstall` script, and ours do (`vp
+  config`, `nuxi prepare`). Every commit then invalidated the install layer and
+  cost about a minute of `pnpm install`. The override copies only the files
+  the install reads, so the layer stays cached until dependencies change. Our
+  own scripts are skipped with `--ignore-scripts`, because neither is needed
+  for a build; `pnpm rebuild` then runs the dependency builds allowed in
+  `pnpm-workspace.yaml`. Add any new file the install reads (a `.npmrc`,
+  `patches/`, a new workspace package) to the step's copy list. The commands
+  before the copies repeat what Railpack generates, because setting `commands`
+  replaces its list.

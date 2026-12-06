@@ -1,5 +1,23 @@
 {
   "$schema": "https://schema.railpack.com",
+  "steps": {
+    "install": {
+      "inputs": [{ "step": "packages:mise" }],
+      "commands": [
+        { "path": "/app/node_modules/.bin" },
+        "mkdir -p /app/node_modules/.cache",
+        { "path": "/opt/pnpm/bin" },
+        "pnpm add -g node-gyp",
+        { "src": ".node-version", "dest": ".node-version" },
+        { "src": "package.json", "dest": "package.json" },
+        { "src": "pnpm-lock.yaml", "dest": "pnpm-lock.yaml" },
+        { "src": "pnpm-workspace.yaml", "dest": "pnpm-workspace.yaml" },
+        { "src": "web/package.json", "dest": "web/package.json" },
+        "pnpm install --frozen-lockfile --prefer-offline --ignore-scripts",
+        "pnpm rebuild"
+      ]
+    }
+  },
   "deploy": {
     "startCommand": "node web/.output/server/index.mjs",
     "inputs": [
