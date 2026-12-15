@@ -161,7 +161,11 @@ const nbsp = " "
 const keyFacts = [
   { icon: "uil:calendar-alt", label: "Termín", value: `19.${nbsp}února 2027` },
   { icon: "uil:clock", label: "Čas", value: "9.00–17.30" },
-  { icon: "uil:map-marker", label: "Místo", value: `Hradec Králové` },
+  {
+    icon: "uil:map-marker",
+    label: "Místo",
+    value: `Laboratoř BRIXdent, Šimkova${nbsp}904/1, Hradec Králové`,
+  },
   { icon: "uil:money-bill", label: "Cena", value: `3${nbsp}400${nbsp}Kč` },
 ]
 
@@ -250,7 +254,10 @@ const lecturers = [
 const practicalInfo = [
   { label: "Termín", value: `19.${nbsp}února 2027` },
   { label: "Čas", value: "9.00–17.30" },
-  { label: "Místo", value: "Hradec Králové (místo bude upřesněno)" },
+  {
+    label: "Místo",
+    value: `Laboratoř BRIXdent, Šimkova${nbsp}904/1, Hradec Králové`,
+  },
   {
     label: "Pro koho",
     value: `Lékaři a${nbsp}nutriční terapeuti pracující s${nbsp}dětskými pacienty`,
