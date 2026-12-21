@@ -5,8 +5,8 @@ export function throwPageError(
   path: string,
 ): never {
   throw createError({
-    statusCode: error.statusCode ?? 500,
-    statusMessage: error.statusCode === 404 ? `Page not found: ${path}` : error.statusMessage,
+    status: error.statusCode ?? 500,
+    statusText: error.statusCode === 404 ? `Page not found: ${path}` : error.statusMessage,
     fatal: true,
   })
 }
