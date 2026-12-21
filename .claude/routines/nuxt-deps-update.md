@@ -124,17 +124,6 @@ names no `h3` type at all, so the hoisted copy no longer matters to typecheck.
 whatever the hoist does. Report both rows in the PR body every run, whether or
 not this run tripped on them.
 
-## Known, not yet documented in the workspace file
-
-Upstream `vite@7.3.2` is in the tree and is what the hoisted root
-`node_modules/vite` points at, pulled in by `autoInstallPeers` as a
-peer-resolution key. No importer declares it. The `vite: "catalog:"` override
-does correctly redirect `@nuxt/vite-builder` to the catalog's
-`@voidzero-dev/vite-plus-core`, so the copy that
-matters is right — but this is the same shape as the h3 incident and nothing in
-`pnpm-workspace.yaml` mentions it. Re-check it each run; if a second real vite
-starts reaching something that matters, it needs its own ISSUE comment.
-
 ## PR body
 
 Use the generic skill's section list, with one substitution: where it says
